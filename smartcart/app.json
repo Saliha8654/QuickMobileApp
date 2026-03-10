@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "SmartCart",
+    "slug": "smartcart",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1A56DB"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.smartcart.pos",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SmartCart uses the camera to detect and scan products."
+      }
+    },
+    "android": {
+      "package": "com.smartcart.pos",
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SmartCart needs camera access to detect products."
+        }
+      ],
+      "expo-font"
+    ],
+    "scheme": "smartcart",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
